@@ -1,24 +1,19 @@
 {
   "name": "cursor-plugin-starters",
   "owner": {
-    "name": "Your Org",
-    "email": "plugins@example.com"
+    "name": "liushoukun",
+    "email": "liushoukun66@gmail.com"
   },
   "metadata": {
-    "description": "Starter marketplace template for Cursor plugins",
+    "description": "研发之翼 Dev Wing：基于 GitHub SDD 流程的研发助手插件",
     "version": "0.1.0",
     "pluginRoot": "plugins"
   },
   "plugins": [
     {
-      "name": "starter-simple",
-      "source": "./plugins/starter-simple",
-      "description": "Minimal plugin with rules and skills only"
-    },
-    {
-      "name": "starter-advanced",
-      "source": "./plugins/starter-advanced",
-      "description": "Full-featured plugin with rules, skills, agents, commands, hooks, and MCP"
+      "name": "dev-wing",
+      "source": "dev-wing",
+      "description": "基于 GitHub SDD 流程的研发助手：需求评审、技术方案、测试用例与代码评审"
     }
   ]
 }

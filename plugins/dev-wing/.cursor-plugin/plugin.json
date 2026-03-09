@@ -1,0 +1,13 @@
+{
+  "name": "dev-wing",
+  "displayName": "研发之翼 Dev Wing",
+  "version": "0.1.0",
+  "description": "基于 GitHub SDD 流程的研发助手：需求评审、技术方案、测试用例与代码评审，配合代码与文档规范。",
+  "author": {
+    "name": "Your Org",
+    "email": "plugins@example.com"
+  },
+  "license": "MIT",
+  "keywords": ["cursor", "plugin", "研发助手", "SDD", "需求评审", "技术方案", "代码评审"],
+  "logo": "assets/logo.svg"
+}
